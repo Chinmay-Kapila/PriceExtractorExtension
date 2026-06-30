@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+
+  "name": "Price Extractor",
+
+  "version": "1.0",
+
+  "description": "Extract prices from any webpage and download them as CSV.",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
